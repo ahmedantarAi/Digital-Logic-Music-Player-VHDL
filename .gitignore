@@ -1,0 +1,7 @@
+# GHDL compilation and simulation artifacts
+*.cf
+*.ghw
+*.vcd
+*.o
+tb_music_player
+tb_music_player.exe
