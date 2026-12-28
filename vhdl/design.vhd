@@ -134,6 +134,7 @@ entity music_player_top is
 end entity music_player_top;
 
 architecture structural of music_player_top is
+    -- Upper bits cnt_q(3 downto 2) are intentionally unused, matching unconnected 74LS161D pins QC/QD
     signal cnt_q      : std_logic_vector(3 downto 0);
     signal mode_sel   : std_logic;
     signal dec_sel_a  : std_logic;

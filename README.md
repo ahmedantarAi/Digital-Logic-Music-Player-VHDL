@@ -28,8 +28,8 @@ A microcontroller-free, pure **74LS TTL hardware melody sequencer** paired with 
 
 ```bash
 ghdl -a vhdl/design.vhd vhdl/testbench.vhd
-ghdl -e testbench
-ghdl -r testbench --wave=wave.ghw
+ghdl -e tb_music_player
+ghdl -r tb_music_player --assert-level=error --wave=wave.ghw
 ```
 
 ## License
